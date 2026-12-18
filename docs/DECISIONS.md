@@ -75,6 +75,20 @@ project] — take that into account." He approved the plan with its dates.
 
 **Done:** `docs/PLAN.md` — dated milestones and milestone 1 by week.
 
+## D8 · 2026-12-18 · Full pace from now, both grants
+
+**Lead:** "It is right to run both at full pace now; there is no point in
+waiting for the NLnet decision. We are working on our own product anyway, we
+are not putting anything off — and if there is a chance to get some extra
+money for it, that is great. So we start now at full pace, in the mode the
+grant provides for; the hours are worked from now on."
+
+**Done:** both NLnet projects (licence-evidence, CodeSupply 2027-01-202, and
+ownkey-backup, Restack 2027-01-203) follow their approved plans at the
+planned rate of about 25 hours a week each from 2026-12-18, without waiting
+for the selection results. The plans and dates stay as approved; the work
+log records the real hours.
+
 ---
 
 Further decisions are added as the work goes.
