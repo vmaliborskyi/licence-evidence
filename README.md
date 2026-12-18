@@ -15,7 +15,7 @@ It shows evidence and uncertainty. It does not give legal advice.
 
 ## Status
 
-Planning. No code yet. Development is planned for 2027, and the work will happen in this repository, in the open.
+Milestone 1 (data model and result specification) started on 2026-12-17, the day the proposal was submitted. The work happens in this repository, in the open: the plan with dates is in [docs/PLAN.md](docs/PLAN.md), the project lead's decisions in [docs/DECISIONS.md](docs/DECISIONS.md), and the daily work in [docs/WORKLOG.md](docs/WORKLOG.md).
 
 ## Planned milestones
 

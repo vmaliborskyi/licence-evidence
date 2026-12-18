@@ -53,6 +53,28 @@ stage of that work. Each milestone report comes with a snapshot of the state
 (release, tests, demo) that shows what was promised. An intermediate state of
 the site or a red CI run is not hidden: the open process explains it.
 
+## D6 · 2026-12-18 · Where the code lives and when it is published
+
+**Lead:** the code lives in his own git all the time; GitHub gets it once a
+week, "the same as for the other grant: Friday, 16:00 — and we have power
+cuts, so that has to be taken into account."
+
+**Done:** the working repository is mirrored to the lead's Forgejo
+(git.life-on.com.ua/vitalii/licence-evidence) by a safety push that runs in
+the evening, in the morning and after a reboot, so a power cut does not lose
+a day. Every Friday around 16:00 the week's commits are published to GitHub
+as a fast-forward; if a power cut prevents it, Saturday or Sunday is used.
+The publication step refuses to publish details of any vulnerability that
+is not yet fixed or disclosed with the maintainers.
+
+## D7 · 2026-12-18 · Even pace over six months
+
+**Lead:** "We should more or less keep to the schedule: we could do the
+whole grant in a week, but we are paid for seven months [six for this
+project] — take that into account." He approved the plan with its dates.
+
+**Done:** `docs/PLAN.md` — dated milestones and milestone 1 by week.
+
 ---
 
 Further decisions are added as the work goes.
